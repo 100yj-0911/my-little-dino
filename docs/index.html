@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Little Dino - 바탕화면에서 키우는 공룡</title>
+  <meta name="description" content="Windows 작업 표시줄 위에서 알부터 어른까지 키우는 픽셀아트 공룡. 설치 없이 무료로 쓸 수 있습니다.">
+  <link rel="icon" href="assets/icon.ico">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@2.40.3/dist/galmuri.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="hero" data-stage="egg">
+      <h1>작업 표시줄에<br>공룡 알이 생겼어요</h1>
+      <p class="lead">My Little Dino는 Windows 바탕화면에서 공룡을 키우는 작은 프로그램입니다. 할 일을 하는 동안 화면 아래에서 함께 지냅니다.</p>
+      <p class="actions">
+        <a class="button" href="../dist/MyLittleDino.zip" download>무료로 다운로드</a>
+        <span class="note">Windows 10, 11 (64비트) · 12MB</span>
+      </p>
+      <p class="hint">아래 알을 클릭하거나, 스크롤을 내려 키워 보세요.</p>
+    </section>
+
+    <section class="split" data-stage="baby">
+      <div>
+        <h2>돌봐 준 만큼 자라요</h2>
+        <p>알은 10분쯤 지나면 깨어납니다. 그다음부터는 배부름과 기분이 모두 절반 이상일 때만 자랍니다.</p>
+        <p>바빠서 못 돌봐도 괜찮습니다. 잠시 멈출 뿐, 어려지거나 죽지 않습니다.</p>
+      </div>
+      <figure class="panel status" role="img" aria-label="상태창: 성장 40%, 배부름 80%, 기분 65%, 고기 다섯 칸 중 2개">
+        <div class="bar"><span>아기</span><i style="--value: 40%; --color: #a9c957"></i></div>
+        <div class="bar"><span>배부름</span><i style="--value: 80%; --color: #d9803f"></i></div>
+        <div class="bar"><span>기분</span><i style="--value: 65%; --color: #d9534f"></i></div>
+        <div class="meats">
+          <img src="assets/meat.png" alt=""><img src="assets/meat.png" alt=""><img src="assets/meat_empty.png" alt=""><img src="assets/meat_empty.png" alt=""><img src="assets/meat_empty.png" alt="">
+        </div>
+      </figure>
+    </section>
+
+    <section class="split" data-stage="child">
+      <div>
+        <h2>고기는 놀아 주고 얻어요</h2>
+        <p>공룡이 "놀아 줘!"라고 하면 새 퀘스트가 나온 것입니다. 마우스로 함께 놀아 주면 고기를 받습니다.</p>
+        <p>어린이가 되면 달리고 점프하기 시작해서, 잡기 퀘스트도 나옵니다.</p>
+      </div>
+      <ul class="panel quests">
+        <li><span>쓰다듬기 5번</span><b>고기 1개</b></li>
+        <li><span>화면 왼쪽 끝에서 오른쪽 끝까지 옮기기</span><b>고기 1개</b></li>
+        <li><span>높은 곳에서 3번 떨어뜨리기</span><b>고기 1개</b></li>
+        <li><span>달리는 공룡 잡기</span><b>고기 2개</b></li>
+        <li><span>점프한 공룡을 공중에서 잡기</span><b>고기 2개</b></li>
+      </ul>
+    </section>
+
+    <section class="split" data-stage="adult" id="download">
+      <div>
+        <h2>이제 직접 키워 보세요</h2>
+        <p>설치할 필요 없이 압축을 풀고 켜면 됩니다. 껐다 켜도 이어지고, 꺼져 있는 동안에는 배고파지지 않습니다.</p>
+        <p class="actions">
+          <a class="button" href="../dist/MyLittleDino.zip" download>무료로 다운로드</a>
+          <span class="note">Windows 10, 11 (64비트) · 12MB</span>
+        </p>
+      </div>
+      <div class="help">
+        <h3>켜는 방법</h3>
+        <ol>
+          <li>받은 zip 파일을 오른쪽 클릭해서 압축을 풉니다.</li>
+          <li><code>MyLittleDino.exe</code>를 더블클릭합니다.</li>
+          <li>공룡을 오른쪽 클릭하면 메뉴가 나옵니다.</li>
+        </ol>
+        <h3>파란 경고 창이 뜨나요?</h3>
+        <p>돈을 내고 서명한 프로그램이 아니라서 Windows가 처음 켤 때 물어볼 수 있습니다. 이 사이트에서 받은 파일이 맞다면 "추가 정보"를 누른 다음 "실행"을 누르세요.</p>
+        <h3>지우고 싶을 때</h3>
+        <p>공룡을 종료하고 exe 파일을 지우면 됩니다. 키우던 기록은 <code>%APPDATA%\DinoPet</code> 폴더에 있습니다.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="pet">
+    <p id="bubble" hidden></p>
+    <img id="heart" src="assets/heart.png" alt="" hidden>
+    <button id="dino" type="button" aria-label="공룡 쓰다듬기"><img src="assets/egg_1.png" alt=""></button>
+  </div>
+
+  <footer class="taskbar">
+    <span id="stage-name">알</span>
+    <span class="growth"><i id="growth-bar"></i></span>
+    <a href="#download">다운로드</a>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
