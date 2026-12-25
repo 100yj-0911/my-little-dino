@@ -6,6 +6,8 @@ Windows 바탕화면에서 알부터 어른까지 키우는 픽셀아트 공룡.
 - 클릭해서 쓰다듬고, 끌어서 옮기고, 퀘스트로 고기를 얻어 먹인다.
 - 껐다 켜도 이어진다.
 
+소개와 다운로드: <https://100yj-0911.github.io/my-little-dino/>
+
 플레이 방법은 [사용법.txt](사용법.txt)에 있다.
 
 ## 실행하기
@@ -55,6 +57,6 @@ py -m pip install pillow pyinstaller
 | `save.py` | 저장하고 불러오기 |
 | `sprites.py` | 그림 불러오기 |
 | `tools/` | 그림과 exe를 만드는 스크립트 |
-| `docs/` | 설계와 단계별 계획 |
+| `docs/` | 소개 사이트(`index.html`)와 설계, 단계별 계획 |
 
 난이도 숫자는 `needs.py`, `quests.py`, `growth.py`의 위쪽에 있다.
